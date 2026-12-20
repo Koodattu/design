@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1060" viewBox="0 0 1000 1060" role="img" aria-labelledby="title desc">
+  <title id="title">North Passage, a study in two colors and one accent</title>
+  <desc id="desc">An amber ferry crosses a blue inlet. The same amber marks a selected departure on ivory paper and lights a few harbor windows at dusk.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b4ced2"/><stop offset="1" stop-color="#f8f6e8"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#588b9c"/><stop offset="1" stop-color="#f6f3e7"/>
+    </linearGradient>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#103449"/><stop offset="1" stop-color="#346277"/>
+    </linearGradient>
+    <filter id="paper" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <path id="pine" d="M0 0l-7 27 4-2-8 22 5-2-9 24h30L6 45l5 2-8-22 4 2z"/>
+    <path id="bird" d="M0 0q8 0 12 6 3-9 17-11-12 5-16 15Q8 4 0 0"/>
+    <path id="cabin" d="M0 40V8L21-10 42 8v32z"/>
+    <path id="wave" d="M0 0l80-2 23 2-43 2z"/>
+  </defs>
+  <g fill="#103449" font-family="Arial, sans-serif">
+    <rect width="1000" height="1060" fill="#f6f3e7"/>
+    <rect width="1000" height="310" fill="url(#sky)"/>
+    <path fill="#f6f3e7" opacity=".53" d="M0 96q28-10 45-6 28-35 77-11 38 1 43 12l119 7L0 103zM1000 135l-275 1 108-9q15-12 42-9 48-38 99 4l26-3z"/>
+    <use href="#bird" transform="translate(822 163) rotate(12)"/>
+    <use href="#bird" transform="translate(858 148) scale(.65)"/>
+    <use href="#bird" transform="translate(794 176) scale(.49)"/>
+    <path fill="#8daeb5" d="M0 198l71-11 32 22 20-6 60 39 76 1 51 24 83-1 48 19 108-2 78-29 34 6 62-29 44 6 84-48 83 11 66-34v140H0z"/>
+    <path fill="#467085" d="M0 160l64 32 22 23 65 23 40 31 50 3 22 14 76 14 267-4 94-13 67-28 33 1 67-29 53-6 80-31v121H0z"/>
+    <path d="M0 232l97 30 55 27 95 18H0zM1000 233l-67 12-84 39-132 23h283z"/>
+    <g transform="translate(0 178)">
+      <use href="#pine" x="8"/><use href="#pine" x="39" y="12"/><use href="#pine" x="65" y="25"/>
+      <use href="#pine" x="93" y="29"/><use href="#pine" x="111" y="37"/>
+      <use href="#pine" x="917" y="13"/><use href="#pine" x="941" y="7"/><use href="#pine" x="983"/>
+    </g>
+    <rect y="305" width="1000" height="165" fill="url(#water)"/>
+    <path fill="#f6f3e7" d="M0 382l283-11-108-5 180-5 28 8 282-6 60 5-71 9-196-1-230 18 42-9z"/>
+    <g fill="#f6f3e7" opacity=".78">
+      <use href="#wave" x="262" y="320"/><use href="#wave" x="787" y="335"/><use href="#wave" x="103" y="349"/>
+      <use href="#wave" x="727" y="396"/><use href="#wave" x="360" y="402"/><use href="#wave" x="568" y="413"/>
+    </g>
+    <g stroke="#103449" fill="#f6f3e7" stroke-width="3">
+      <path d="M360 329v-29h84v-21h118v-23h47l13 23 20 24 6 26z"/>
+      <path d="M374 299h272m-207-20h188m-71-23h59m-80 20v-54m-13 15h26m-6 43-7-40-58 39"/>
+      <path fill="#103449" d="M398 297v-30h22l7 30zm163-31h23v10h-23zm30 0h13l5 10h-18z"/>
+      <path stroke-width="10" stroke-dasharray="14 5" d="M454 290h174m-254 23h260"/>
+      <path fill="#ffb332" d="M323 324h275l100-11-33 42-31 13H366z"/>
+      <path fill="#103449" d="M355 358h300l-16 11H366z"/>
+    </g>
+    <path fill="#ffb332" opacity=".72" d="M367 378l251-4-38 6 42 3-186 4 34-4zm64 16 132-3-47 6z"/>
+    <rect width="1000" height="460" filter="url(#paper)" opacity=".14"/>
+    <text x="60" y="51" font-size="17" font-weight="bold" letter-spacing="3">NORTH PASSAGE</text>
+    <text x="940" y="51" text-anchor="end" font-size="17" font-weight="bold">Sailings　　 The islands　　 Travel info</text>
+    <text x="500" y="158" text-anchor="middle" font-family="Georgia, serif" font-size="79" letter-spacing="-3">Island time.</text>
+    <text x="500" y="198" text-anchor="middle" font-size="21">A 40-minute crossing from the city to the outer islands.</text>
+
+    <text x="60" y="526" font-family="Georgia, serif" font-size="47" letter-spacing="-1">Choose a sailing</text>
+    <text x="940" y="522" text-anchor="end" font-size="19">Saturday, 12 June</text>
+    <path d="M60 554h880M60 613h880M60 677h880M60 736h880" fill="none" stroke="#103449" stroke-opacity=".35"/>
+    <rect x="60" y="613" width="880" height="64" fill="#ffb332"/>
+    <g font-size="21">
+      <text x="85" y="591">09:00</text><text x="280" y="591">Old Harbor to West Island</text><text x="830" y="591">Select</text>
+      <g font-weight="bold">
+        <text x="85" y="653">11:30</text><text x="280" y="653">Old Harbor to West Island</text><text x="830" y="653">Selected</text>
+        <path d="M795 644l7 7 13-16" fill="none" stroke="#103449" stroke-width="3"/>
+      </g>
+      <text x="85" y="714">14:00</text><text x="280" y="714">Old Harbor to West Island</text><text x="830" y="714">Select</text>
+    </g>
+
+    <rect y="792" width="1000" height="268" fill="url(#dusk)"/>
+    <path fill="#204b5f" d="M0 978l62-5 101 14 184-4 51-10 127 4 85-25 65 3 54 18 124-16 147-6v74H0z"/>
+    <path d="M0 984l80 1 66 8 118-2 113 12 184-4 67-17 74-8 57 3 115-9 126-40v84H0z"/>
+    <use href="#cabin" x="678" y="947"/><use href="#cabin" x="729" y="952"/>
+    <use href="#cabin" x="786" y="938"/><use href="#cabin" x="831" y="946"/>
+    <use href="#pine" x="893" y="905"/><use href="#pine" x="930" y="887"/><use href="#pine" x="989" y="884"/>
+    <path fill="#ffb332" d="M688 957h7v10h-7zm12 0h7v10h-7zm44 8h7v10h-7zm54-14h7v12h-7zm13 0h7v12h-7zm30 6h7v10h-7z"/>
+    <rect y="1007" width="1000" height="53" fill="#173f52"/>
+    <path fill="#ffb332" opacity=".8" d="M676 1011h45l-27 4 14 4h-29l19-5zm115 1h37l-30 4 22 3-19 2 15 3h-18l10-4-15-3z"/>
+    <rect y="792" width="1000" height="268" filter="url(#paper)" opacity=".09"/>
+    <g fill="#f6f3e7">
+      <text x="60" y="862" font-size="17" font-weight="bold" letter-spacing="3">NORTH PASSAGE</text>
+      <text x="60" y="905" font-family="Georgia, serif" font-size="30">See you on the island.</text>
+      <g font-size="17">
+        <text x="610" y="862">Timetables</text><text x="610" y="897">Fares</text>
+        <text x="800" y="862">Accessibility</text><text x="800" y="897">Contact us</text>
+      </g>
+    </g>
+  </g>
+</svg>
